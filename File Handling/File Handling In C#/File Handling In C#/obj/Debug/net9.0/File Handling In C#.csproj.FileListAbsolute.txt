@@ -1,0 +1,14 @@
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\bin\Debug\net9.0\File Handling In C#.exe
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\bin\Debug\net9.0\File Handling In C#.deps.json
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\bin\Debug\net9.0\File Handling In C#.runtimeconfig.json
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\bin\Debug\net9.0\File Handling In C#.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\bin\Debug\net9.0\File Handling In C#.pdb
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.AssemblyInfoInputs.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.AssemblyInfo.cs
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.csproj.CoreCompileInputs.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\refint\File Handling In C#.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.pdb
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\File Handling In C#.genruntimeconfig.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\File Handling\File Handling In C#\File Handling In C#\obj\Debug\net9.0\ref\File Handling In C#.dll
